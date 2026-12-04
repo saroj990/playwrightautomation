@@ -5,3 +5,6 @@ __pycache__/
 *.xlsx
 problem sheet/
 problemstatement
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
